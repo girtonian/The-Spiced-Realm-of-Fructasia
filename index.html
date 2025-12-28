@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Spiced Realms of Fructasia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <h1>The Spiced Realms of Fructasia</h1>
+      <p class="tagline">An Adventure Through the Crumbling Kingdoms</p>
+    </div>
+    <nav>
+      <a href="#play">Play Game</a>
+      <a href="#about">About</a>
+      <a href="#characters">Characters</a>
+      <a href="guide.html" id="guide-link" class="locked">Guide 🔒</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero">
+      <div class="hero-content">
+        <img src="assets/images/logo.png" alt="Fructasia Logo" class="logo">
+        <p class="description">
+          Explore an interconnected world of whimsical fruitcake kingdoms, 
+          solve puzzles, battle corrupted enemies, and uncover the mystery 
+          behind the Great Crumbling.
+        </p>
+        <a href="#play" class="cta-button">Play Now</a>
+      </div>
+    </section>
+
+    <!-- Game Embed -->
+    <section id="play">
+      <h2>Play the Game</h2>
+      <div class="game-container">
+        <iframe 
+          src="YOUR_REPLIT_URL" 
+          width="1280" 
+          height="720" 
+          frameborder="0">
+        </iframe>
+      </div>
+      <div class="controls-info">
+        <h3>Controls</h3>
+        <ul>
+          <li><strong>Arrow Keys / WASD:</strong> Move</li>
+          <li><strong>Z:</strong> Attack</li>
+          <li><strong>X:</strong> Use Item</li>
+          <li><strong>C:</strong> Roll/Dodge</li>
+          <li><strong>M:</strong> Map</li>
+          <li><strong>ESC:</strong> Pause Menu</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+      <h2>About the Game</h2>
+      <div class="about-content">
+        <p>
+          <strong>The Spiced Realms of Fructasia</strong> is a top-down 
+          action-adventure game inspired by classic Zelda titles. Play as 
+          Pip Pocketloaf or Captain Rummy Nightwave as you explore a vast 
+          interconnected world, solve environmental puzzles, battle enemies, 
+          and discover ancient secrets.
+        </p>
+        <div class="features">
+          <div class="feature">
+            <h3>🗺️ Explore</h3>
+            <p>Six unique regions filled with secrets, NPCs, and hidden areas</p>
+          </div>
+          <div class="feature">
+            <h3>⚔️ Combat</h3>
+            <p>Real-time action combat with character-specific abilities</p>
+          </div>
+          <div class="feature">
+            <h3>🧩 Puzzles</h3>
+            <p>Environmental puzzles that require items and character abilities</p>
+          </div>
+          <div class="feature">
+            <h3>📖 Story</h3>
+            <p>Uncover the lore of Fructasia through quests and collectibles</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Characters Section -->
+    <section id="characters">
+      <h2>Choose Your Hero</h2>
+      <div class="characters-grid">
+        <div class="character-card">
+          <img src="assets/images/characters/pip.png" alt="Pip Pocketloaf">
+          <h3>Pip Pocketloaf</h3>
+          <p class="character-type">Mini Adventurer</p>
+          <p class="character-description">
+            Fast and agile, Pip excels at exploration and quick combat. 
+            Her dash ability lets her cross gaps and avoid danger.
+          </p>
+          <div class="character-stats">
+            <div class="stat">
+              <span class="stat-label">Speed:</span>
+              <div class="stat-bar" style="--value: 100%"></div>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Power:</span>
+              <div class="stat-bar" style="--value: 60%"></div>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Defense:</span>
+              <div class="stat-bar" style="--value: 40%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="character-card">
+          <img src="assets/images/characters/rummy.png" alt="Captain Rummy">
+          <h3>Captain Rummy Nightwave</h3>
+          <p class="character-type">Rum Cake Captain</p>
+          <p class="character-description">
+            Powerful and resilient, Rummy deals heavy damage and can 
+            withstand more hits. His spin attack clears groups of enemies.
+          </p>
+          <div class="character-stats">
+            <div class="stat">
+              <span class="stat-label">Speed:</span>
+              <div class="stat-bar" style="--value: 60%"></div>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Power:</span>
+              <div class="stat-bar" style="--value: 100%"></div>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Defense:</span>
+              <div class="stat-bar" style="--value: 80%"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Unlock Message -->
+    <section id="unlock-guide">
+      <div class="unlock-box">
+        <h2>🔒 Unlock the Complete Guide</h2>
+        <p>
+          Complete the game to unlock the full strategy guide with:
+        </p>
+        <ul>
+          <li>Detailed world map with all secrets marked</li>
+          <li>Complete walkthrough for every quest</li>
+          <li>Item locations and upgrade paths</li>
+          <li>Boss strategies and weaknesses</li>
+          <li>Hidden lore and character backstories</li>
+        </ul>
+        <p id="unlock-progress">Progress: <span id="progress-value">0%</span></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 The Spiced Realms of Fructasia. A Girtonian Production.</p>
+    <p>Based on the Fructasia Mascot Bible</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
